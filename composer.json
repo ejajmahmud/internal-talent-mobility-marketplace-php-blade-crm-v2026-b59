@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/internal-talent-mobility-marketplace-php-blade-crm-v2026-b59",
+  "description": "Internal Job Board & Talent Mobility Marketplace - PHP 8.3 / Native Blade Component CRM & Lead Scoring Portal",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
